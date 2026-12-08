@@ -46,9 +46,9 @@ spoke-to-spoke traffic does not flow through the hub by default.
 
 ### 8. Effective routes
 ![Effective routes](08-effective-routes.png)
+
 ## Key Learnings
 - VNet peering is **non-transitive**: Spoke1 cannot reach Spoke2 through the hub by default
 - Address spaces of peered VNets must not overlap
 - Effective routes show how traffic is actually routed
 - To allow spoke-to-spoke traffic, you need a route through a network virtual appliance or Azure Firewall in the hub, or a direct peering between the spokes
-- 
